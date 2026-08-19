@@ -51,7 +51,7 @@ The dataset is useful for demonstrating neural network learning because the clas
 
 ---
 
-## 🧠 What is Early Stopping?
+## What is Early Stopping?
 
 Early Stopping is a technique that monitors a model's performance on validation data during training.
 
@@ -70,7 +70,7 @@ Early Stopping detects this behavior and stops training before the model becomes
 
 ---
 
-## 🔄 Training Process
+## Training Process
 
 The general training process can be visualized as:
 
@@ -94,7 +94,7 @@ This allows us to select the model from the epoch where validation performance w
 
 ---
 
-## 📈 Training vs Validation Performance
+## Training vs Validation Performance
 
 During training, two important measurements are monitored:
 
@@ -119,7 +119,7 @@ The goal is not necessarily to maximize training accuracy, but to achieve strong
 
 ---
 
-## 🛡️ Why Early Stopping Helps
+## Why Early Stopping Helps
 
 Without Early Stopping, a neural network may continue training even after it has already reached its optimal generalization performance.
 
@@ -135,7 +135,7 @@ Early Stopping provides a simple way to control this behavior.
 
 ---
 
-## 🔑 Important Parameters
+## Important Parameters
 
 Early Stopping implementations commonly use parameters such as:
 
@@ -165,7 +165,7 @@ When enabled, the model restores the weights from the epoch with the best monito
 
 ---
 
-## 🧪 Notebook Workflow
+## Notebook Workflow
 
 The notebook follows this workflow:
 
@@ -183,7 +183,7 @@ The notebook follows this workflow:
 
 ---
 
-## 📚 Key Concepts Demonstrated
+## Key Concepts Demonstrated
 
 * Artificial Neural Networks
 * Binary Classification
@@ -199,7 +199,7 @@ The notebook follows this workflow:
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * **Python**
 * **NumPy**
@@ -209,7 +209,7 @@ The notebook follows this workflow:
 
 ---
 
-## 🎓 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I learned:
 
@@ -222,7 +222,7 @@ Through this project, I learned:
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 Possible extensions include:
 
@@ -238,7 +238,7 @@ Possible extensions include:
 
 ---
 
-## 💡 Final Takeaway
+## Final Takeaway
 
 Early Stopping demonstrates an important principle in Deep Learning:
 
